@@ -1,0 +1,14 @@
+
+services:
+  web:
+    build: .
+    container_name: dissertation-devops-app
+
+    ports:
+      - "5000:5000"
+
+    environment:
+      ENABLE_DEMO_ENDPOINTS: "true"
+      PORT: "5000"
+
+    restart: unless-stopped
